@@ -1,0 +1,16 @@
+# Secrets — never commit these
+.env
+service_account.json
+*.json.key
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.Python
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
